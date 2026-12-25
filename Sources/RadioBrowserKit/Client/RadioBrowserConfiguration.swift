@@ -3,7 +3,7 @@ import Foundation
 /// Settings for a ``RadioBrowserClient``.
 public struct RadioBrowserConfiguration: Sendable {
     /// The User-Agent every request sends. Radio Browser asks apps to send a descriptive one.
-    public static let defaultUserAgent = "RadioBrowserKit/1.0"
+    public static let defaultUserAgent = "RadioBrowserKit/1.1"
 
     /// Where the list of API servers comes from.
     public static let defaultDiscoveryURL = URL(string: "https://all.api.radio-browser.info/json/servers")!
