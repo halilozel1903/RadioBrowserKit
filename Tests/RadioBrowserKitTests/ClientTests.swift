@@ -42,7 +42,7 @@ struct ClientTests {
         let stub = StubbedClient { _ in try .json("stations") }
         _ = try await stub.client.topClickedStations(limit: 5)
         let request = try #require(stub.requests.last)
-        #expect(request.value(forHTTPHeaderField: "User-Agent") == "RadioBrowserKit/1.0")
+        #expect(request.value(forHTTPHeaderField: "User-Agent") == "RadioBrowserKit/1.1")
         #expect(request.value(forHTTPHeaderField: "Accept") == "application/json")
 
         let custom = StubbedClient(userAgent: "MyRadio/2.1") { _ in try .json("stations") }

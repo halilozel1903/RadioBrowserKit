@@ -45,7 +45,7 @@ Captured by CI from the example app, *Wavelength*, with live data from the Radio
 ## Features
 
 - **Mirror discovery and failover**: the API has no single host. The client loads the server list from `all.api.radio-browser.info/json/servers`, falls back to `de1`, `de2`, `fi1` and `at1.api.radio-browser.info` when that fails, picks a random mirror, and moves on to the next one when a mirror is down or answers 5xx/429.
-- **A descriptive User-Agent** on every request (`RadioBrowserKit/1.0` by default; set your app's own).
+- **A descriptive User-Agent** on every request (`RadioBrowserKit/1.1` by default; set your app's own).
 - **Station search** with every common filter: name, country code, country, state, language, tag (or several), codec, minimum and maximum bitrate, order, reverse, `hidebroken`, limit and offset.
 - **Top lists and the directory**: top clicked and top voted stations, countries, tags and languages with station counts, stations by uuid.
 - **Click counting**: `countClick(stationID:)` calls `/json/url/{uuid}`, as Radio Browser asks apps to do when a station starts; `RadioPlayer` does it for you.

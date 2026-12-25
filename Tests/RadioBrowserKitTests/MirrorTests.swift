@@ -45,7 +45,7 @@ struct MirrorTests {
             "fi1.api.radio-browser.info",
             "at1.api.radio-browser.info",
         ])
-        #expect(configuration.userAgent == "RadioBrowserKit/1.0")
+        #expect(configuration.userAgent == "RadioBrowserKit/1.1")
     }
 
     @Test func movesAFailedMirrorToTheBack() async {
