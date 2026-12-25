@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/halilozel1903/RadioBrowserKit/actions/workflows/ci.yml"><img src="https://github.com/halilozel1903/RadioBrowserKit/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <img src="https://img.shields.io/badge/Swift-6.2-F05138?logo=swift&logoColor=white" alt="Swift 6.2">
+  <img src="https://img.shields.io/badge/Swift-6.2%2B-F05138?logo=swift&logoColor=white" alt="Swift 6.2 or newer">
   <img src="https://img.shields.io/badge/macOS-14%2B-000000?logo=apple" alt="macOS 14+">
   <img src="https://img.shields.io/badge/tvOS-17%2B-000000?logo=apple" alt="tvOS 17+">
   <img src="https://img.shields.io/badge/iOS-17%2B-000000?logo=apple" alt="iOS 17+">
@@ -84,7 +84,7 @@ Or add it to `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/halilozel1903/RadioBrowserKit", from: "1.0.0")
+    .package(url: "https://github.com/halilozel1903/RadioBrowserKit", from: "1.1.0")
 ],
 targets: [
     .target(name: "MyApp", dependencies: [
@@ -224,12 +224,16 @@ Launch with `-screenshot browse|search|home|nowplaying` to open the scenes CI ca
 
 ## Requirements
 
-- Swift 6.2 / Xcode 26
+- Xcode 26 or later (Swift 6.2 or newer); built and tested with Xcode 27 and Swift 6.4
 - macOS 14, tvOS 17 or iOS 17
 
 ## Credits
 
 Station data from the [Radio Browser](https://www.radio-browser.info) community database. Radio Browser is free to use; please send a descriptive User-Agent and count clicks only when a user starts a station. Streams and logos belong to their stations.
+
+## Contributing
+
+Issues and pull requests are welcome. Please run `swift test` before opening a PR.
 
 ## License
 
